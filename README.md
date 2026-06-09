@@ -1,6 +1,6 @@
 # Premier Projet
 
-Bienvnue dans mon premier projet GitHub !
+Bienvenue dans mon premier projet GitHub !
 
 ## Description
 
